@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jujutsu Kaisen Verse | The jujutsu encyclopedia</title>
+<meta name="description" content="An interactive Jujutsu Kaisen encyclopedia: characters, grades, cursed techniques, Domain Expansions, cursed objects, clans, relationships and the story timeline. Anime-safe by default.">
+<meta name="theme-color" content="#07060b">
+<link rel="icon" href="assets/cover/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&family=Shippori+Mincho:wght@600&display=swap">
+<link rel="stylesheet" href="css/engine.css">
+<link rel="stylesheet" href="css/theme.css">
+</head>
+<body data-page="home">
+<a class="skip" href="#main">Skip to content</a>
+<header id="nav"></header>
+<main id="main">
+  <section class="hero"><div class="wrap hero-grid"><div class="hero-copy"><p class="kicker">The jujutsu encyclopedia</p><h1><span class="cursed">Jujutsu Kaisen</span> Verse<span class="jp" lang="ja">呪術廻戦</span></h1><p class="lead">Sorcerers, curses, cursed techniques and Domain Expansions, from the Heian era to Halloween in Shibuya. Anime-safe by default, with manga spoilers sealed until you open them.</p><form class="hero-search" id="hero-search" role="search"><div class="field"><span class="ico"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></span><input class="input" type="search" placeholder="Try Gojo, Malevolent Shrine, Grade 1…" aria-label="Search the archive"></div><button class="btn primary" type="submit">Search</button></form><div class="hero-ctas"><a class="btn" href="domains.html">Domain gallery</a><a class="btn" href="grades.html">Special Grades</a><a class="btn" href="network.html">Relationship map</a></div><div class="stats" id="stats"></div></div><div class="hero-seal" aria-hidden="true"><svg viewBox="0 0 400 400"><defs><radialGradient id="hs" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ff2e63" stop-opacity=".9"/><stop offset=".5" stop-color="#8f5bff" stop-opacity=".35"/><stop offset="1" stop-color="#07060b" stop-opacity="0"/></radialGradient></defs><g class="ring" fill="none" stroke="#c4a8ff" stroke-opacity=".6"><circle cx="200" cy="200" r="170" stroke-dasharray="2 10" stroke-width="3"/><circle cx="200" cy="200" r="150" stroke-width="1"/><path d="M200 30v30M200 340v30M30 200h30M340 200h30M80 80l21 21M299 299l21 21M320 80l-21 21M101 299l-21 21" stroke="#ff2e63" stroke-width="3"/></g><g class="ring r2" fill="none" stroke="#8f5bff" stroke-opacity=".7"><polygon points="200,70 313,265 87,265" stroke-width="2"/><polygon points="200,330 87,135 313,135" stroke-width="2"/></g><g class="core"><path d="M200 120c-22 34-50 48-50 82a50 50 0 0 0 100 0c0-34-28-48-50-82z" fill="#ff2e63" opacity=".85"/><ellipse cx="200" cy="206" rx="24" ry="14" fill="#07060b"/><circle cx="200" cy="206" r="8" fill="#ff2e63"/></g></svg></div></div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><div><p class="kicker">Featured</p><h2 class="section-title">Key <em>figures</em></h2></div>
+      <a class="btn" href="archive.html">Open the archive →</a></div>
+    <div class="grid-cards" id="featured"><div class="state loading"><span class="loader"></span><p>Loading records…</p></div></div>
+  </div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><div><p class="kicker">Explore</p><h2 class="section-title">The archive</h2></div></div>
+    <div class="sections" id="sections"></div>
+  </div></section>
+  <section class="section"><div class="wrap spotlight" id="spotlight"></div></section>
+  <section class="section"><div class="wrap">
+    <div class="section-head"><div><p class="kicker">Story</p><h2 class="section-title">Story arcs</h2></div><a class="btn" href="timeline.html">Full timeline →</a></div>
+    <div class="arcs" id="arcs"></div>
+  </div></section>
+</main>
+<footer class="site-foot"><div class="wrap">
+  <a href="https://rith-1437.github.io/anime-verse/">← Anime Verse</a>
+  <span>Anime-safe by default (Season 1, Jujutsu Kaisen 0, Season 2). Turn on manga spoilers for everything after Shibuya.</span>
+</div></footer>
+<noscript><p class="wrap" style="padding:20px 0">This encyclopedia needs JavaScript to load its records.</p></noscript>
+<script src="js/config.js"></script>
+<script src="js/data/characters.js"></script>
+<script src="js/data/spirits.js"></script>
+<script src="js/data/powers.js"></script>
+<script src="js/data/items.js"></script>
+<script src="js/data/world.js"></script>
+<script src="js/data/timeline.js"></script>
+<script src="js/media-index.js"></script>
+<script src="js/engine/core.js"></script>
+<script src="js/engine/shell.js"></script>
+<script src="js/engine/viewer.js"></script>
+<script src="js/engine/home.js"></script>
+</body>
+</html>
