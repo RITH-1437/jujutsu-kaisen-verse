@@ -203,7 +203,7 @@ window.V.config = (() => {
       ]
     },
 
-    network: { types: ["character", "spirit", "org"] },
+    network: { types: ["character", "spirit", "org"], start: "yuji" },
 
     timelineKinds: {
       event: { label: "Turning point", color: "#a98bff" },
