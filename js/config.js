@@ -17,6 +17,8 @@ window.V.config = (() => {
   return {
     site: {
       name: "Jujutsu Kaisen Verse", brand: "Jujutsu Kaisen", short: "JJK", storage: "jjkv",
+      searchEmpty: "Try a name, grade, technique or group.",
+      pagesDir: "html/",   /* every page except index.html lives in html/ (see V.href) */
       searchHint: "Search sorcerers, curses, techniques, domains…",
       mark: `<svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><defs><radialGradient id="bm" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ff2e63"/><stop offset="1" stop-color="#5b1fa8"/></radialGradient></defs>
         <circle cx="20" cy="20" r="17" fill="none" stroke="url(#bm)" stroke-width="2.4"/><path d="M20 7c-4 6-9 8-9 14a9 9 0 0 0 18 0c0-6-5-8-9-14z" fill="url(#bm)" opacity=".9"/><circle cx="20" cy="22" r="3.4" fill="#0b0810"/></svg>`
@@ -198,8 +200,8 @@ window.V.config = (() => {
     tree: {
       groups: [
         { id: "zenin", name: "Zen'in clan", color: "#d4a24a", note: "One of the three great families. Toji left the clan and took the name Fushiguro, which his son Megumi carries.", members: ["naobito", "naoya", "toji", "megumi", "maki", "mai"] },
-        { id: "itadori", name: "Itadori family", color: "#ff7043", note: "Yuji was raised by his grandfather Wasuke. What the anime leaves open about his parents is told in the manga.", members: ["wasuke", "jin", "kenjaku", "yuji"] },
-        { id: "wombs", name: "Death Painting brothers", color: "#e53950", note: "The Death Painting Wombs were born from a woman, curses and the experiments of Noritoshi Kamo, a name Kenjaku once wore.", members: ["kenjaku", "choso", "eso", "kechizu"] }
+        { id: "itadori", name: "Itadori family", color: "#ff7043", note: "Yuji was raised by his grandfather Wasuke. What the anime leaves open about his parents is told in the manga.", members: ["wasuke", "jin", "yuji"], membersM: ["kaori", "pseudo-geto"] },
+        { id: "wombs", name: "Death Painting brothers", color: "#e53950", note: "The Death Painting Wombs were born from a woman, curses and the experiments of Noritoshi Kamo, a name now known to belong to the sorcerer in Geto's body.", members: ["pseudo-geto", "choso", "eso", "kechizu"] }
       ]
     },
 

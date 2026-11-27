@@ -2,20 +2,41 @@
 
 Every page shares one skeleton (head, nav slot, scripts) and one of the
 engine's page layouts: home, archive, roster, explorer, tree, compare,
-network, timeline. Edit tools/site.json and rerun:
+network, timeline. index.html is written to the site root and every other
+page to SITE["pagesDir"] (html/), with paths made relative to where each
+page lives. Edit tools/site.json and rerun:
 
     python tools/build_pages.py
 """
 import html
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = json.loads((ROOT / "tools" / "site.json").read_text(encoding="utf-8"))
 E = html.escape
+PAGES_DIR = SITE.get("pagesDir", "")
 
 
-def head(page, title, desc):
+def link(target, root):
+    """Path from a page `root` levels below the site root ("" or "../") to a
+    site-root path. Page files other than index.html live in PAGES_DIR."""
+    if re.match(r"^(?:[a-z][a-z0-9+.-]*:|/|#|\?)", target):
+        return target
+    m = re.match(r"^([^?#]*)(.*)$", target)
+    file, rest = m.group(1), m.group(2)
+    if re.fullmatch(r"[^/]+\.html", file):
+        return root + ("" if file == "index.html" else PAGES_DIR) + file + rest
+    return root + target
+
+
+def relink(markup, root):
+    """Rewrite every href/src in hand-written markup (site.json) for this page."""
+    return re.sub(r'(href|src)="([^"]+)"', lambda m: f'{m.group(1)}="{link(m.group(2), root)}"', markup)
+
+
+def head(page, title, desc, root):
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -24,12 +45,12 @@ def head(page, title, desc):
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
 <meta name="theme-color" content="{SITE['themeColor']}">
-<link rel="icon" href="assets/cover/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{root}assets/cover/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{SITE['fonts']}">
-<link rel="stylesheet" href="css/engine.css">
-<link rel="stylesheet" href="css/theme.css">
+<link rel="stylesheet" href="{root}css/engine.css">
+<link rel="stylesheet" href="{root}css/theme.css">
 </head>"""
 
 
@@ -193,30 +214,35 @@ BODY = {"home": body_home, "archive": body_archive, "roster": body_roster, "expl
 
 def build(file, p):
     kind = p["kind"]
-    attrs = f' data-page="{kind}"' + (f' data-collection="{p["collection"]}"' if p.get("collection") else "")
+    sub = file != "index.html" and bool(PAGES_DIR)
+    root = "../" * PAGES_DIR.strip("/").count("/") + "../" if sub else ""
+    attrs = f' data-page="{kind}"' + (f' data-root="{root}"' if root else "") + (f' data-collection="{p["collection"]}"' if p.get("collection") else "")
     if p.get("nav"):
         attrs += f' data-nav="{p["nav"]}"'
     scripts = ["js/config.js", *[f"js/data/{d}" for d in SITE["data"]], "js/media-index.js",
                "js/engine/core.js", "js/engine/shell.js", "js/engine/viewer.js", f"js/engine/{SCRIPT_OF[kind]}.js"]
     foot = f"""
 <footer class="site-foot"><div class="wrap">
-  <a href="{SITE['hub']}">← Anime Verse</a>
+  <a href="{link(SITE['hub'], root)}">← Anime Verse</a>
   <span>{E(SITE['footNote'])}</span>
 </div></footer>"""
-    out = f"""{head(kind, p['title'], p['desc'])}
+    body = relink(BODY[kind](p), root)
+    out = f"""{head(kind, p['title'], p['desc'], root)}
 <body{attrs}>
 <a class="skip" href="#main">Skip to content</a>
 <header id="nav"></header>
 <main id="main">
-  {BODY[kind](p)}
+  {body}
 </main>{foot}
 <noscript><p class="wrap" style="padding:20px 0">This encyclopedia needs JavaScript to load its records.</p></noscript>
-{chr(10).join(f'<script src="{s}"></script>' for s in scripts)}
+{chr(10).join(f'<script src="{root}{s}"></script>' for s in scripts)}
 </body>
 </html>
 """
-    (ROOT / file).write_text(out, encoding="utf-8", newline="\n")
-    print("wrote", file)
+    dest = ROOT / (PAGES_DIR + file if sub else file)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(out, encoding="utf-8", newline="\n")
+    print("wrote", dest.relative_to(ROOT).as_posix())
 
 
 if __name__ == "__main__":

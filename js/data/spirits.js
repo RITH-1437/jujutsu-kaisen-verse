@@ -20,7 +20,7 @@ window.V.data.spirits = [
   {
     id: "mahito", name: "Mahito", jp: "真人", kind: "Disaster Curse", role: "Curse born from human hatred",
     rank: "special", origin: "Humans' hatred and fear of each other", orgs: ["g-disaster-curses"], status: "Absorbed", arc: "mahito", first: "Season 1", featured: true, color: "#8ec5d6",
-    bio: "A curse born from the hatred humans feel for one another, who can touch and reshape the soul. He enjoys toying with humans: he kills Junpei and Nanami and gravely wounds Nobara in front of Yuji. Yuji and Todo defeat him in Shibuya, and Kenjaku absorbs him with Cursed Spirit Manipulation.",
+    bio: "A curse born from the hatred humans feel for one another, who can touch and reshape the soul. He enjoys toying with humans: he kills Junpei and Nanami and gravely wounds Nobara in front of Yuji. Yuji and Todo defeat him in Shibuya, and the sorcerer wearing Geto's body absorbs him with Cursed Spirit Manipulation.",
     abilities: [{ n: "Black Flash", d: "Lands Black Flash against Yuji in Shibuya." }],
     forms: [
       { name: "Patchwork curse", desc: "His base form, scarred with stitches." },
@@ -52,6 +52,18 @@ window.V.data.spirits = [
     id: "finger-bearer", name: "Finger Bearer", kind: "Cursed Spirit", role: "Eishu Juvenile Detention Center",
     rank: "special", origin: "A cursed womb that swallowed one of Sukuna's fingers", status: "Exorcised", arc: "intro", first: "Season 1",
     bio: "A Special Grade curse that matures inside the Eishu Juvenile Detention Center. It overwhelms the first-years, and Sukuna kills it after taking over Yuji's body."
+  },
+  {
+    id: "mahoraga", name: "Mahoraga", jp: "魔虚羅", alt: ["Eight-Handled Sword Divergent Sila Divine General Mahoraga"], kind: "Shikigami", role: "The Ten Shadows' strongest shikigami",
+    origin: "The Ten Shadows Technique", status: "Destroyed", arc: "shibuya", first: "Season 2", color: "#e8e3d2",
+    bio: "The most powerful of the Ten Shadows shikigami, which no user in history has tamed. Summoning it untamed turns the summoning into a taming ritual that can kill the user. The wheel over its head turns as it adapts to any phenomenon used against it. Megumi calls it in Shibuya as a last resort to take a curse user down with him; Sukuna takes over Yuji's body, saves Megumi and destroys it with Malevolent Shrine.",
+    bioM: "Sukuna, who later takes Megumi's body and the Ten Shadows with it, uses Mahoraga's adaptation against Gojo in Shinjuku.",
+    abilities: [{ n: "Adaptation", d: "Every turn of its wheel adapts it further to whatever hurt it." }, { n: "Sword of Extermination", d: "A blade charged with positive energy, deadly to curses." }]
+  },
+  {
+    id: "rainbow-dragon", name: "Rainbow Dragon", jp: "虹龍", kind: "Cursed Spirit", role: "One of Geto's curses",
+    origin: "Not stated", orgs: ["g-geto-faction"], status: "Destroyed", arc: "hidden", first: "Season 2", color: "#7ad6c4",
+    bio: "A serpentine curse with the hardest body among those Geto commands. He sends it against Toji Fushiguro, who tears through it before beating Geto."
   },
   {
     id: "inventory-curse", name: "Inventory Curse", kind: "Cursed Spirit", role: "Toji's weapon store",

@@ -2,6 +2,7 @@
   "themeColor": "#07060b",
   "fonts": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&family=Shippori+Mincho:wght@600&display=swap",
   "hub": "https://rith-1437.github.io/anime-verse/",
+  "pagesDir": "html/",
   "footNote": "Anime-safe by default (Season 1, Jujutsu Kaisen 0, Season 2). Turn on manga spoilers for everything after Shibuya.",
   "data": [
     "characters.js",

@@ -15,7 +15,7 @@
   --line: rgba(181, 160, 255, .13); --line-strong: rgba(181, 160, 255, .26);
   --hover: rgba(143, 91, 255, .12); --track: rgba(255, 255, 255, .08);
   --btn-bg: rgba(255, 255, 255, .055); --btn-hover: rgba(143, 91, 255, .16); --field-bg: rgba(255, 255, 255, .05);
-  --text: #eeeaf7; --text-soft: #b5adc9; --text-faint: #807896;
+  --text: #eeeaf7; --text-soft: #b5adc9; --text-faint: #938ba9;  /* faint text kept above 5:1 on the panels */
   --accent: #8f5bff; --accent-soft: #c4a8ff; --focus: #ff2e63;
   --accent-grad: #8f5bff;
   --on-accent: #fff;
@@ -57,3 +57,9 @@ body[data-collection="domains"] .x-copy { z-index: 2; }
 
 @media (max-width: 1080px) { .hero-grid { grid-template-columns: 1fr; } .hero-seal { width: min(300px, 80%); order: -1; } }
 @media (max-width: 640px) { .hero { min-height: 0; } .hero-seal { width: 220px; } }
+
+/* ------------------------------------------------------ accessibility */
+/* keyboard focus is crimson everywhere; panels that take focus get it too */
+.v-panel:focus-visible, .tl-body:focus-visible, .tree-scroll:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
+.card:focus-visible, .x-tile:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; box-shadow: 0 0 0 5px rgba(255, 46, 99, .18); }
+@media (forced-colors: active) { .badge, .chip, .btn { border: 1px solid CanvasText; } }

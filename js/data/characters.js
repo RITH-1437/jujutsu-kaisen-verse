@@ -5,7 +5,7 @@
 window.V.data.characters = [
   {
     id: "yuji", name: "Yuji Itadori", jp: "虎杖 悠仁", kind: "Jujutsu Sorcerer", role: "First-year · Sukuna's vessel",
-    orgs: ["g-tokyo-high"], parentsM: ["jin", "kenjaku"], status: "Active", arc: "intro", first: "Season 1", featured: true, color: "#ff5a5f",
+    orgs: ["g-tokyo-high"], parentsM: ["jin", "pseudo-geto"], status: "Active", arc: "intro", first: "Season 1", featured: true, color: "#ff5a5f",
     titles: ["Vessel of Ryomen Sukuna"],
     bio: "A high schooler with superhuman physical strength who swallowed one of Sukuna's fingers to save Megumi and became the King of Curses' vessel. Sentenced to death, he is granted a stay of execution until he has eaten every finger, and enrols at Tokyo Jujutsu High under Gojo. He learns Divergent Fist, lands his first Black Flash against Hanami, and in Shibuya loses control to Sukuna before defeating Mahito with Todo.",
     bioM: "Kenjaku is revealed to have borne him in the body of his mother, Kaori. After Shibuya he fights through the Culling Game, and in the final battle against Sukuna he uses Blood Manipulation, Sukuna's own slashing technique and a Domain Expansion of his own to free Megumi.",
@@ -54,7 +54,7 @@ window.V.data.characters = [
     id: "gojo", name: "Satoru Gojo", jp: "五条 悟", kind: "Jujutsu Sorcerer", role: "Teacher, Tokyo Jujutsu High",
     rank: "special", orgs: ["g-tokyo-high", "g-gojo-clan"], status: "Sealed", statusM: "Deceased", arc: "hidden", first: "Season 1", featured: true, color: "#6fd6ff",
     titles: ["The Strongest"],
-    bio: "The strongest sorcerer alive, born with both the Limitless and the Six Eyes. As a student he escorted Riko Amanai with Suguru Geto, was nearly killed by Toji Fushiguro and awoke to the reverse cursed technique and Hollow Purple. Now a teacher, he shields his students from the higher-ups. In Shibuya, Kenjaku seals him in the Prison Realm.",
+    bio: "The strongest sorcerer alive, born with both the Limitless and the Six Eyes. As a student he escorted Riko Amanai with Suguru Geto, was nearly killed by Toji Fushiguro and awoke to the reverse cursed technique and Hollow Purple. Now a teacher, he shields his students from the higher-ups. In Shibuya, the sorcerer wearing Geto's body seals him in the Prison Realm.",
     bioM: "Unsealed during the Culling Game, he fights Sukuna in the Shinjuku Showdown and is killed.",
     abilities: [
       { n: "Six Eyes", d: "Perceives cursed energy in fine detail and lets him use the Limitless with almost no waste." },
@@ -108,12 +108,13 @@ window.V.data.characters = [
     id: "panda", name: "Panda", kind: "Cursed Corpse", role: "Second-year",
     rank: "g2", orgs: ["g-tokyo-high"], status: "Active", arc: "jjk0", first: "Jujutsu Kaisen 0",
     bio: "An Abrupt Mutated Cursed Corpse made by principal Masamichi Yaga, with a will of its own and three cores. Panda's 'Gorilla' core trades defence for blows that bypass armour. A loyal classmate of Maki, Inumaki and Yuta.",
-    abilities: [{ n: "Three cores", d: "Panda core, the Gorilla core and the Sister core." }, { n: "Drumming Beat", d: "The Gorilla core's shock that passes through defence." }]
+    abilities: [{ n: "Three cores", d: "Each core is a separate soul. Panda switches between them in a fight." }, { n: "Gorilla core", d: "Trades defence for Drumming Beat, a shock that passes through armour. First used against Mechamaru." },
+      { n: "Sister core", d: "The third core, revealed after Shibuya.", m: true }]
   },
   {
     id: "geto", name: "Suguru Geto", jp: "夏油 傑", kind: "Curse User", role: "Former sorcerer · cult leader",
     rank: "special", orgs: ["g-geto-faction"], status: "Deceased", arc: "hidden", first: "Jujutsu Kaisen 0", featured: true, color: "#9a5bff",
-    bio: "Gojo's best friend at Jujutsu High and one of 'the strongest'. He swallows curses to control them. After Riko's death and a mission among villagers abusing two sorcerer children, he massacres the village, takes the girls in and becomes a curse user who wants a world of sorcerers only. He leads the Night Parade of a Hundred Demons, loses to Yuta and is killed by Gojo. Kenjaku now wears his corpse.",
+    bio: "Gojo's best friend at Jujutsu High and one of 'the strongest'. He swallows curses to control them. After Riko's death and a mission among villagers abusing two sorcerer children, he massacres the village, takes the girls in and becomes a curse user who wants a world of sorcerers only. He leads the Night Parade of a Hundred Demons, loses to Yuta and is killed by Gojo. A year later his corpse is walking again, worn by someone else.",
     abilities: [{ n: "Cursed Spirit Manipulation", d: "Absorbs defeated curses and commands them." }, { n: "Maximum: Uzumaki", d: "Compresses his curses into one blast." }]
   },
   {
@@ -130,28 +131,31 @@ window.V.data.characters = [
   },
   {
     id: "choso", name: "Choso", jp: "脹相", kind: "Cursed Womb", role: "Death Painting Womb No. 1",
-    rank: "special", rankNote: "Death Painting Wombs 1 to 3 are Special Grade cursed objects.", orgs: ["g-disaster-curses"], parents: ["kenjaku"], status: "Active", statusM: "Deceased", arc: "death", first: "Season 1", featured: true, color: "#c0392b",
-    bio: "The eldest of the Death Painting brothers, half-human and half-curse, created by Noritoshi Kamo. He joins Mahito's side to avenge Eso and Kechizu, whom Yuji and Nobara killed. In Shibuya, mid-fight, he realises that Yuji is also his brother and turns against Kenjaku to protect him.",
+    rank: "special", rankNote: "Death Painting Wombs 1 to 3 are Special Grade cursed objects.", orgs: ["g-disaster-curses"], parents: ["pseudo-geto"], status: "Active", statusM: "Deceased", arc: "death", first: "Season 1", featured: true, color: "#c0392b",
+    bio: "The eldest of the Death Painting brothers, half-human and half-curse, created by Noritoshi Kamo. He joins Mahito's side to avenge Eso and Kechizu, whom Yuji and Nobara killed. In Shibuya, mid-fight, he realises that Yuji is also his brother, and turns on the man in Geto's body who created them all.",
     bioM: "He fights beside Yuji through the Culling Game and dies in Shinjuku shielding him from Sukuna.",
     abilities: [{ n: "Blood Manipulation", d: "The Kamo clan's inherited technique, without the risk of anaemia: his blood is part curse." }, { n: "Piercing Blood", d: "A compressed beam of blood." }, { n: "Supernova", d: "Blood orbs that burst into a hail of needles." }]
   },
   {
     id: "eso", name: "Eso", jp: "壊相", kind: "Cursed Womb", role: "Death Painting Womb No. 2",
-    rank: "special", orgs: ["g-disaster-curses"], parents: ["kenjaku"], status: "Deceased", arc: "death", first: "Season 1",
+    rank: "special", orgs: ["g-disaster-curses"], parents: ["pseudo-geto"], status: "Deceased", arc: "death", first: "Season 1",
     bio: "The second Death Painting brother. He and Kechizu fight Yuji and Nobara, who kill them with Black Flash and Resonance.",
     abilities: [{ n: "Wing King", d: "Blood that rots whoever it touches." }]
   },
   {
     id: "kechizu", name: "Kechizu", jp: "血塗", kind: "Cursed Womb", role: "Death Painting Womb No. 3",
-    rank: "special", orgs: ["g-disaster-curses"], parents: ["kenjaku"], status: "Deceased", arc: "death", first: "Season 1",
+    rank: "special", orgs: ["g-disaster-curses"], parents: ["pseudo-geto"], status: "Deceased", arc: "death", first: "Season 1",
     bio: "The third Death Painting brother. He fights with Eso and dies by Nobara's Resonance and Yuji's punch."
   },
   {
-    id: "kenjaku", name: "Kenjaku", jp: "羂索", alt: ["Noritoshi Kamo (150 years ago)"], kind: "Curse User", role: "Ancient sorcerer in Geto's body",
+    /* The name "Kenjaku" is first given in the manga (ch. 145, after
+       Shibuya), so the anime-safe name is the fandom's "Pseudo-Geto" and
+       the id avoids the real name too. */
+    id: "pseudo-geto", name: "Kenjaku", nameA: "Pseudo-Geto", alt: ["Noritoshi Kamo (150 years ago)"], kind: "Curse User", role: "Ancient sorcerer in Geto's body",
     orgs: ["g-disaster-curses"], status: "Active", statusM: "Deceased", arc: "kyoto", first: "Season 1", featured: true, color: "#7a3fb5",
-    titles: ["Architect of the Shibuya Incident"],
+    titles: ["Architect of the Shibuya Incident"], titlesM: ["Kenjaku (羂索)"],
     bio: "An ancient sorcerer who survives by moving his brain from body to body. He wears Suguru Geto's corpse, stitched across the forehead, and with it Geto's Cursed Spirit Manipulation. About 150 years ago he was Noritoshi Kamo, 'the most evil sorcerer in history', and fathered the Death Painting Wombs. He plans the Shibuya Incident, seals Gojo in the Prison Realm, absorbs Mahito and uses Maximum: Uzumaki to trigger Idle Transfiguration across Japan.",
-    bioM: "He bore Yuji in the body of Yuji's mother, Kaori. He starts the Culling Game, fuses with Tengen and is killed by Yuta in Shinjuku.",
+    bioM: "Tengen names him: Kenjaku. He bore Yuji in the body of Yuji's mother, Kaori. He starts the Culling Game, kills Yuki Tsukumo, absorbs Tengen and is killed by Yuta in Shinjuku.",
     abilities: [{ n: "Body transplant", d: "Moves his brain into a corpse and gains its technique." }, { n: "Cursed Spirit Manipulation", d: "Geto's technique." }, { n: "Idle Transfiguration (Uzumaki)", d: "Releases Mahito's technique through Maximum: Uzumaki." }]
   },
   {
@@ -185,7 +189,7 @@ window.V.data.characters = [
   },
   {
     id: "kusakabe", name: "Atsuya Kusakabe", jp: "日下部 篤也", kind: "Jujutsu Sorcerer", role: "Teacher, Tokyo Jujutsu High",
-    rank: "g1", orgs: ["g-tokyo-high"], status: "Active", arc: "shibuya", first: "Season 2",
+    rank: "g1", orgs: ["g-tokyo-high", "g-new-shadow"], status: "Active", arc: "shibuya", first: "Season 2",
     bio: "A Grade 1 teacher with no cursed technique, who fights only with swordsmanship and Simple Domain of the New Shadow Style."
   },
   {
@@ -211,7 +215,7 @@ window.V.data.characters = [
   },
   {
     id: "miwa", name: "Kasumi Miwa", jp: "三輪 霞", kind: "Jujutsu Sorcerer", role: "Second-year, Kyoto",
-    rank: "g3", orgs: ["g-kyoto-high"], status: "Active", arc: "kyoto", first: "Season 1",
+    rank: "g3", orgs: ["g-kyoto-high", "g-new-shadow"], status: "Active", arc: "kyoto", first: "Season 1",
     bio: "A Grade 3 Kyoto student who fights with a katana and Simple Domain to support her poor family. A self-declared fan of Gojo."
   },
   {
@@ -239,7 +243,7 @@ window.V.data.characters = [
   {
     id: "yuki", name: "Yuki Tsukumo", jp: "九十九 由基", kind: "Jujutsu Sorcerer", role: "Special Grade, freelance",
     rank: "special", status: "Active", statusM: "Deceased", arc: "shibuya", first: "Season 2", color: "#f1c40f",
-    bio: "One of the few Special Grade sorcerers, who rarely takes missions and travels to find a way to wipe out curses for good. Todo's teacher. She appears at the very end of the Shibuya Incident beside Choso to face Kenjaku.",
+    bio: "One of the few Special Grade sorcerers, who rarely takes missions and travels to find a way to wipe out curses for good. Todo's teacher. She appears at the very end of the Shibuya Incident beside Choso to face the man in Geto's body.",
     bioM: "Her technique, Star Rage, gives her attacks virtual mass. She dies fighting Kenjaku, turning her own body into a black hole.",
   },
   {
@@ -269,10 +273,69 @@ window.V.data.characters = [
     bio: "The grandfather who raised Yuji. On his deathbed he tells Yuji to help people and to die surrounded by others."
   },
   {
-    id: "uraume", name: "Uraume", jp: "裏梅", kind: "Curse User", role: "Kenjaku's ally",
+    id: "uraume", name: "Uraume", jp: "裏梅", kind: "Curse User", role: "Ally of the man in Geto's body",
     status: "Active", arc: "shibuya", first: "Season 2",
-    bio: "A curse user who uses ice. Seen at Kenjaku's side at the end of the Shibuya Incident.",
+    bio: "A curse user who uses ice. Seen at the side of the man in Geto's body at the end of the Shibuya Incident.",
     bioM: "A servant of Sukuna since the Heian era, Uraume helps him regain his true form."
+  },
+  {
+    id: "tengen", name: "Tengen", jp: "天元", alt: ["Master Tengen"], kind: "Jujutsu Sorcerer", role: "Keeper of Jujutsu High's barriers",
+    status: "Active", statusM: "Absorbed", arc: "hidden", first: "Season 2", color: "#d8c9a3",
+    bio: "An immortal sorcerer whose barriers protect Jujutsu High and much of the jujutsu world. Immortality is not the same as not ageing: every 500 years Tengen must merge with a Star Plasma Vessel, or evolve into something no longer human. In 2006 that vessel is Riko Amanai.",
+    bioM: "Tengen meets Yuji's group after Shibuya, names the sorcerer in Geto's body as Kenjaku and explains his plan. Kenjaku later absorbs Tengen with Cursed Spirit Manipulation."
+  },
+  {
+    id: "kuroi", name: "Misato Kuroi", jp: "黒井 美里", kind: "Non-sorcerer", role: "Riko's caretaker",
+    status: "Active", arc: "hidden", first: "Season 2",
+    bio: "The maid who raised Riko Amanai and is the closest thing she has to family. She is kidnapped while Gojo and Geto escort Riko, and rescued in Okinawa."
+  },
+  {
+    id: "shiu", name: "Shiu Kong", jp: "孔 時雨", kind: "Non-sorcerer", role: "Broker",
+    status: "Active", arc: "hidden", first: "Season 2",
+    bio: "A broker who passes jobs to Toji Fushiguro, including the Time Vessel Association's bounty on Riko Amanai."
+  },
+  {
+    id: "nanako", name: "Nanako Hasaba", jp: "枷場 菜々子", kind: "Curse User", role: "Geto's adopted daughter", canon: "check",
+    orgs: ["g-geto-faction"], status: "Active", arc: "hidden", first: "Season 2",
+    bio: "One of the two sorcerer girls Geto found caged by villagers who called them monsters. He kills the villagers and raises the girls himself. By the Night Parade they fight for him and adore him. In Shibuya, a year after his death, the sisters feed the unconscious Yuji ten of Sukuna's fingers."
+  },
+  {
+    id: "mimiko", name: "Mimiko Hasaba", jp: "枷場 美々子", kind: "Curse User", role: "Geto's adopted daughter", canon: "check",
+    orgs: ["g-geto-faction"], status: "Active", arc: "hidden", first: "Season 2",
+    bio: "Nanako's sister, rescued from the same village by Geto. She follows him into the Night Parade of a Hundred Demons and, in Shibuya, helps Nanako feed Yuji ten of Sukuna's fingers."
+  },
+  {
+    id: "miguel", name: "Miguel", kind: "Curse User", role: "Geto's ally",
+    orgs: ["g-geto-faction"], status: "Active", arc: "jjk0", first: "Jujutsu Kaisen 0",
+    bio: "A sorcerer from overseas who sides with Geto. In the Night Parade of a Hundred Demons he holds Gojo off in Shinjuku with the Black Rope, buying Geto time to attack Jujutsu High.",
+    abilities: [{ n: "Black Rope", d: "A cursed tool that unravels techniques, so even Gojo's Infinity has to deal with it." }]
+  },
+  {
+    id: "akari", name: "Akari Nitta", jp: "新田 明", kind: "Jujutsu Sorcerer", role: "Assistant manager",
+    orgs: ["g-tokyo-high"], status: "Active", arc: "death", first: "Season 1",
+    bio: "An assistant manager who supports Yuji and Nobara on their missions, including the Yasohachi Bridge case. Arata Nitta's elder sister."
+  },
+  {
+    id: "arata", name: "Arata Nitta", jp: "新田 新", kind: "Jujutsu Sorcerer", role: "First-year, Kyoto",
+    orgs: ["g-kyoto-high"], status: "Active", arc: "kyoto", first: "Season 1",
+    bio: "A Kyoto first-year whose technique keeps injuries from getting any worse. In Shibuya he stabilises the wounded, Nobara among them.",
+    abilities: [{ n: "Wound stasis", d: "Stops a wound from worsening. It does not heal it." }]
+  },
+  {
+    id: "ui-ui", name: "Ui Ui", jp: "憂憂", kind: "Jujutsu Sorcerer", role: "Mei Mei's younger brother",
+    status: "Active", arc: "shibuya", first: "Season 2",
+    bio: "Mei Mei's devoted younger brother. In Shibuya he fights at her side and uses his technique to teleport them out of danger.",
+    abilities: [{ n: "Teleportation", d: "Moves himself and those with him to another place." }]
+  },
+  {
+    id: "ogami", name: "Granny Ogami", kind: "Curse User", role: "Curse user, Shibuya",
+    status: "Deceased", arc: "shibuya", first: "Season 2",
+    bio: "A curse user working for the Shibuya plotters. Her séance technique brings back a dead person's body and abilities in a living vessel, her grandson. She uses it on Toji Fushiguro, whose revived body breaks free of her control and kills her."
+  },
+  {
+    id: "nagi", name: "Nagi Yoshino", jp: "吉野 凪", kind: "Non-sorcerer", role: "Junpei's mother",
+    status: "Deceased", arc: "mahito", first: "Season 1",
+    bio: "Junpei's warm, easy-going mother. A curse drawn to a Sukuna finger planted in their home kills her, and Mahito uses her death to turn Junpei against his school."
   },
   /* ---------------------------------------------------------- manga only */
   {
@@ -305,5 +368,20 @@ window.V.data.characters = [
     id: "kaori", name: "Kaori Itadori", jp: "虎杖 香織", kind: "Non-sorcerer", role: "Jin's wife", sp: "m",
     status: "Deceased", arc: "prep", first: "Manga",
     bio: "Jin's wife. After she died, Kenjaku took over her body, and in it bore Yuji."
+  },
+  {
+    id: "yorozu", name: "Yorozu", jp: "万", kind: "Jujutsu Sorcerer", role: "Heian-era sorcerer", sp: "m",
+    status: "Deceased", arc: "culling", first: "Manga",
+    bio: "A sorcerer of the Heian era, reincarnated in Tsumiki Fushiguro's body for the Culling Game. Obsessed with Sukuna, she uses Construction to build insects, armour and a perfect sphere. Sukuna, in Megumi's body, kills her, and Tsumiki with her."
+  },
+  {
+    id: "hana", name: "Hana Kurusu", jp: "来栖 華", alt: ["Angel"], kind: "Jujutsu Sorcerer", role: "Culling Game player", sp: "m", canon: "check",
+    status: "Active", arc: "culling", first: "Manga",
+    bio: "A girl who shares her body with Angel, a Heian-era sorcerer. Angel's technique extinguishes other cursed techniques, which makes her vital to the plan to free Gojo from the Prison Realm. She is drawn to Megumi and fights for him against Sukuna."
+  },
+  {
+    id: "takaba", name: "Fumihiko Takaba", jp: "高羽 史彦", kind: "Jujutsu Sorcerer", role: "Comedian", sp: "m",
+    status: "Active", arc: "culling", first: "Manga",
+    bio: "A struggling comedian who awakens in the Culling Game. His technique, Comedian, makes whatever he believes is funny come true. He holds Kenjaku in a long comedy duel during the final battle."
   }
 ];
