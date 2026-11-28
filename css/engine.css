@@ -538,3 +538,21 @@ button.ability:hover { background: var(--btn-hover); }
 .site-foot .wrap { display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: center; justify-content: space-between; }
 .site-foot a { color: var(--text-soft); text-decoration: none; font-weight: 600; }
 .site-foot a:hover { color: var(--text); }
+
+/* Back-to-hub button in the header. From 1280px it shows its label and the
+   spoiler switch uses its short label so the nav links keep their room; below
+   that it is arrow-only, and once the links fold into the menu (<=1080px) it
+   moves into the menu as a normal menu item. */
+.hub-link { display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; text-decoration: none; }
+.hub-menu-link { display: none !important; }
+@media (min-width: 1081px) {
+  .spoiler-switch .lbl-long { display: none; }
+  .spoiler-switch .lbl-short { display: inline; }
+}
+@media (max-width: 1279px) { .hub-link .lbl { display: none; } }
+@media (max-width: 1240px) and (min-width: 1081px) {
+  .nav-inner { gap: 12px; }
+  .nav-links a { padding: 8px 8px; }
+  .nav-search kbd { display: none; }
+}
+@media (max-width: 1080px) { .hub-link { display: none; } .hub-menu-link { display: block !important; } }

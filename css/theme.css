@@ -63,3 +63,17 @@ body[data-collection="domains"] .x-copy { z-index: 2; }
 .v-panel:focus-visible, .tl-body:focus-visible, .tree-scroll:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
 .card:focus-visible, .x-tile:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; box-shadow: 0 0 0 5px rgba(255, 46, 99, .18); }
 @media (forced-colors: active) { .badge, .chip, .btn { border: 1px solid CanvasText; } }
+
+/* Header fit with the hub button. The header stops widening at ~1300px, where the
+   "Anime Verse" label would push nav links out of view, so the hub button stays
+   arrow-only (its title / aria-label still say "Back to Anime Verse"). Between the
+   menu breakpoint and 1280px the search and spoiler controls go compact early. */
+.hub-link .lbl { display: none; }
+@media (max-width: 1280px) {
+  .nav-search .lbl, .nav-search kbd { display: none; }
+  .spoiler-switch .lbl-long { display: none; }
+  .spoiler-switch .lbl-short { display: inline; }
+}
+@media (min-width: 1081px) and (max-width: 1140px) { .nav-links a { padding: 8px 6px; } }
+/* Smallest phones: the switch drops its "Spoilers" text (the tooltip remains) so the brand fits. */
+@media (max-width: 380px) { .spoiler-switch .lbl-short { display: none; } }
