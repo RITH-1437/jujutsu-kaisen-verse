@@ -49,8 +49,8 @@ def head(page, title, desc, root):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{SITE['fonts']}">
-<link rel="stylesheet" href="{root}css/engine.css">
-<link rel="stylesheet" href="{root}css/theme.css">
+<link rel="stylesheet" href="{root}css/engine.min.css">
+<link rel="stylesheet" href="{root}css/theme.min.css">
 </head>"""
 
 
@@ -235,7 +235,7 @@ def build(file, p):
   {body}
 </main>{foot}
 <noscript><p class="wrap" style="padding:20px 0">This encyclopedia needs JavaScript to load its records.</p></noscript>
-{chr(10).join(f'<script src="{root}{s}"></script>' for s in scripts)}
+{chr(10).join(f'<script src="{root}{s[:-3]}.min.js"></script>' for s in scripts)}
 </body>
 </html>
 """
