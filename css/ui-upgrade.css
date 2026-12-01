@@ -1,0 +1,71 @@
+/* ==========================================================================
+   JUJUTSU KAISEN VERSE — family UI upgrade layer (presentation only)
+
+   Loaded after engine.min.css and theme.min.css. Additive and reversible:
+   delete this file and remove its <link> from the HTML heads to restore the
+   original look. Crimson/violet cursed-energy identity is preserved.
+   ========================================================================== */
+
+:root {
+  --u-ease: cubic-bezier(.2, .7, .2, 1);
+  --u-accent: var(--accent);
+  --u-focus: var(--focus); /* #ff2e63 — readable on every dark panel */
+}
+
+/* ---------------------------------------------------- 1. typography rhythm */
+html { -webkit-text-size-adjust: 100%; }
+body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+h1, h2, h3, .section-title, .page-head h1, .hero h1, .kicker { text-wrap: balance; }
+.lead, .card-sub { text-wrap: pretty; }
+
+/* --------------------------------------------- 2. consistent keyboard focus */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+[tabindex]:not([tabindex="-1"]):focus-visible {
+  outline: 2px solid var(--u-focus);
+  outline-offset: 3px;
+}
+
+/* ------------------------------------------- 3. interaction feedback polish */
+.btn, .chip, .badge.link, .tab, .nav-links a, .site-foot a, .tier, .rel-item {
+  transition: color .18s var(--u-ease), background-color .18s var(--u-ease),
+              border-color .18s var(--u-ease), box-shadow .18s var(--u-ease),
+              transform .18s var(--u-ease);
+}
+.btn:active, .chip:active, .tier:active, .tab:active { transform: translateY(1px); }
+
+/* cards and tiles: unify the subtle hover lift */
+.card, .x-tile, .section-card {
+  transition: transform .25s var(--u-ease), border-color .25s var(--u-ease), box-shadow .25s var(--u-ease);
+}
+.card:hover, .card:focus-visible,
+.x-tile:hover, .x-tile:focus-visible,
+.section-card:hover, .section-card:focus-visible { transform: translateY(-4px); }
+
+/* -------------------------------------------------- 4. layout safety net */
+img, svg, video, canvas { max-width: 100%; }
+.grid-cards > *, .sections > *, .x-grid > *, .groups > *, .ability-list > * { min-width: 0; }
+
+/* ------------------------------------------------------- 5. touch targets */
+@media (max-width: 640px) {
+  .btn, .chip, .tab, .nav-links a, .tier { min-height: 40px; }
+  .btn.sm, .chip.sm { min-height: 34px; }
+}
+
+/* ------------------------------------- 6. motion & high-contrast safeguards */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+@media (forced-colors: active) {
+  .btn, .chip, .badge, .card, .x-tile { border: 1px solid CanvasText; }
+  .tab[aria-selected="true"] { outline: 2px solid Highlight; }
+}
