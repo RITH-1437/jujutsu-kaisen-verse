@@ -47,8 +47,6 @@
 
 /* --------------------------------------------- grade colours on roster */
 .tier .rank, .rank { text-shadow: 0 0 8px rgba(0, 0, 0, .6); }
-.rtable tbody tr td:first-child { border-left: 2px solid transparent; }
-.rtable tbody tr:hover td:first-child { border-left-color: var(--c); }
 
 /* ------------------------------------------- domain gallery atmosphere */
 body[data-collection="domains"] .x-tile { aspect-ratio: 16 / 10; }
@@ -62,7 +60,6 @@ body[data-collection="domains"] .x-copy { z-index: 2; }
 /* keyboard focus is crimson everywhere; panels that take focus get it too */
 .v-panel:focus-visible, .tl-body:focus-visible, .tree-scroll:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
 .card:focus-visible, .x-tile:focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; box-shadow: 0 0 0 5px rgba(255, 46, 99, .18); }
-@media (forced-colors: active) { .badge, .chip, .btn { border: 1px solid CanvasText; } }
 
 /* Header fit with the hub button. The header stops widening at ~1300px, where the
    "Anime Verse" label would push nav links out of view, so the hub button stays
